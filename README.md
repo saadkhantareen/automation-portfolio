@@ -1,5 +1,9 @@
 # Automation Portfolio - Ready to Implement
 
+**Featured portfolio: 5 industries, 2 projects each - 10 projects only. See [portfolio-10-projects.md](portfolio-10-projects.md) for the quoted list with direct links.**
+
+Tools: n8n, Make, Zapier, GoHighLevel, AI Automation
+
 Tools: n8n, Make, Zapier, GoHighLevel, AI Automation (OpenAI, Claude, Gemini)
 
 This is a ready-to-deploy automation library. I import the matching workflow, connect the client's own accounts, customize the fields, prompts and routing for that business, test it, then activate it.
