@@ -1,8 +1,22 @@
 # Featured Portfolio - 5 Industries, 2 Projects Each
 
-10 projects only. Easy to implement, ready to import in n8n. Each one is a real `.json` workflow in this repo.
+10 real projects only. Each project has its own folder with a problem, solution, workflow steps, setup guide, and a ready-to-import `workflow.json`. Open a project folder to see the full project, not just a JSON file.
 
 Tools: n8n, Make, Zapier, GoHighLevel, AI Automation
+
+
+## Project folders - open these, not just the JSON
+
+1. Real Estate - Facebook Leads to CRM: [projects/01-real-estate-facebook-leads-to-crm/](projects/01-real-estate-facebook-leads-to-crm/)
+2. Real Estate - AI Lead Qualification: [projects/02-real-estate-ai-lead-qualification/](projects/02-real-estate-ai-lead-qualification/)
+3. E-commerce - Shopify to Odoo: [projects/03-ecommerce-shopify-customers-to-odoo/](projects/03-ecommerce-shopify-customers-to-odoo/)
+4. E-commerce - WooCommerce to Slack: [projects/04-ecommerce-woocommerce-product-to-slack/](projects/04-ecommerce-woocommerce-product-to-slack/)
+5. Healthcare - Calendly to Notion: [projects/05-healthcare-calendly-booking-to-notion/](projects/05-healthcare-calendly-booking-to-notion/)
+6. Healthcare - Sheets to Calendar: [projects/06-healthcare-sheets-to-google-calendar/](projects/06-healthcare-sheets-to-google-calendar/)
+7. Education - Typeform to Airtable: [projects/07-education-typeform-to-airtable/](projects/07-education-typeform-to-airtable/)
+8. Education - Gmail AI Evaluation: [projects/08-education-gmail-ai-evaluation-to-sheets/](projects/08-education-gmail-ai-evaluation-to-sheets/)
+9. Local Services - Lead to WhatsApp: [projects/09-local-services-lead-to-whatsapp/](projects/09-local-services-lead-to-whatsapp/)
+10. Local Services - Stripe Paid to HubSpot + Slack: [projects/10-local-services-stripe-paid-to-hubspot-slack/](projects/10-local-services-stripe-paid-to-hubspot-slack/)
 
 ## 1. Real Estate
 
